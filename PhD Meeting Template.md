@@ -2,6 +2,7 @@
 tags:
   - meeting-note
   - phd
+  - individual-meeting
 date: <% tp.date.now("YYYY-MM-DD") %>
 ---
 <%*
